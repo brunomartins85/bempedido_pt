@@ -1,0 +1,25 @@
+Fase 1: Fundação e Isolamento (A Infraestrutura)
+1. Estrutura Monorepo: Criar as pastas raiz backend e frontend dentro do teu repositório.
+2. O Guarda-Costas: Criar um .gitignore boladão para não inundar o GitHub com ficheiros de sistema, cache ou pastas gigantes do Node.
+3. Segredos de Estado: Configurar o ficheiro .env com as credenciais do banco de dados para a segurança não ir por água abaixo.
+4. A Mágica dos Containers: Escrever os Dockerfiles (para o ambiente Python e Node) e o docker-compose.yml para orquestrar e unir o Postgres, o Django e o Vue.
+
+Fase 2: O Motor (Backend com Django & Ninja)
+5. Ignição do Django: Iniciar o projeto base dentro do Docker e plugar a configuração diretamente no container do PostgreSQL.
+6. O App Central: Criar o módulo principal (vamos chamar de core ou pedidos) onde a lógica vai morar.
+7. Arquitetura de Dados: Desenhar os modelos no Python para as tabelas Mesa, Categoria e Produto.
+8. O Batismo de Fogo (Migrações): Rodar os comandos para o Django transformar esse código Python em tabelas reais no banco de dados.
+9. O Banquete do JSON: Criar o script automatizado para o banco de dados engolir aquele teu JSON de cardápio num único clique, sem trabalho braçal.
+10. Construção da API: Configurar o Django Ninja e construir os endpoints: listar as mesas, entregar o cardápio e receber o carrinho de compras.
+
+Fase 3: A Fachada (Frontend com Vue & Tailwind)
+11. Ignição do Vue: Gerar o esqueleto do projeto usando o Vite, já trazendo o Pinia para a festa.
+12. Pintura e Acabamento: Instalar e configurar o Tailwind CSS para dar vida aos layouts que desenhaste.
+13. O Cérebro Local (Pinia): Configurar a "store" para segurar o estado do carrinho, as quantidades e a mesa ativa sem ficar a bombardear o servidor a cada segundo.
+14. Comunicação: Preparar o Axios para fazer a ponte HTTP e consumir as rotas do teu Django Ninja.
+15. Tela de Login: Transformar aquele teu HTML estático do porteiro num componente reativo real.
+16. Tela do Salão (Mapa de Mesas): Implementar o teu layout com a lógica dinâmica de CSS Grid para respeitar as filas exatas da Sala e da Esplanada.
+17. Tela de Pedido e Conferência: Montar o cardápio com a barra de busca em tempo real e a lógica de agrupar as categorias antes de clicar no botão gigante de enviar.
+
+Fase 4: O Teste de Sobrevivência
+18. Fluxo End-to-End: Fazer login com o garçom, abrir a mesa 115, pesquisar "Bife Ancho", adicionar duas cervejas, disparar o pedido e validar se tudo aterrou em segurança e formatado no PostgreSQL
